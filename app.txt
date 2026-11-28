@@ -1,3 +1,4 @@
 Version initiale de l'application.
 Ajout de la fonctionnalité 1.
 Modification par A
+Ligne modifiée par B.
